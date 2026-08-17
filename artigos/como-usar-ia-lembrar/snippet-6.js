@@ -1,0 +1,1 @@
+const score = bm25Score * 0.7 + recencyScore * 0.3
